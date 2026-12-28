@@ -6,7 +6,7 @@ A collection of my accepted LeetCode solutions to track my progress and strength
 
 ## 📊 LeetCode Stats
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/[krS2kGoOyb]?theme=dark&font=Karma&ext=heatmap)
+![LeetCode Stats](https://leetcard.jacoblin.cool/krS2kGoOyb?theme=dark&font=Karma&ext=heatmap)
 
 
 ## 🛠️ Languages & Tools
@@ -34,5 +34,5 @@ Each problem is automatically stored in its own folder, named after its problem 
 
 ## 🔗 Connect With Me
 
-- **LeetCode:** [leetcode.com/u/[krS2kGoOyb]](https://leetcode.com/u/krS2kGoOyb/]/)
+- **LeetCode:** [leetcode.com/u/krS2kGoOyb](https://leetcode.com/u/krS2kGoOyb/]/)
 - **LinkedIn:** [https://www.linkedin.com/in/hrigarth-yadav/]
